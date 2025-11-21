@@ -1,0 +1,126 @@
+* {
+  box-sizing: border-box;
+}
+body{
+  background: #23252C;
+
+}
+
+.card{
+    width: 300px;
+    background-color: #1f1f22;       /* dark card */
+    padding: 20px;
+    border-radius: 12px;
+    color: white;
+    text-align: center;
+    margin: 0 auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+    font-family: Arial, sans-serif;
+}
+
+.card-avatar{
+  width: 100%;
+  height: 50%;
+  border-radius: 12px;
+  margin-bottom: 20px;
+
+}
+.card-title {
+  font-size: 1.5rem;
+  margin-bottom: 5px;
+
+}
+.card h3{
+  font-size: 1rem;
+  margin-bottom: 6px;
+color: #F3BF99;
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: #cccccc;
+  margin-bottom: 20px;
+}
+/* Container to place both buttons in same line */
+.button-row {
+  display: flex;
+  gap: 12px;            /* space between buttons */
+  justify-content: center;
+  margin-top: 20px;
+}
+
+/* Make both buttons equal width */
+.button-row button {
+  flex: 1;
+}
+
+/* General button styling */
+button {
+  width: 100%;
+  padding: 10px 0;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;   /* center text+icon */
+  gap: 8px;                  /* space between icon & text */
+}
+
+/* Email button */
+.button-email {
+  background: white;
+  color: #333;
+}
+
+/* LinkedIn button */
+.button-linkedin {
+  background: #0A66C2;
+  color: white;
+}
+
+/* Optional: icon size */
+.icon {
+  width: 18px;
+  height: 18px;
+}
+
+
+.footer {
+  /* background-color: #161619; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+
+  padding: 20px 0;
+
+  border-radius: 0 0 12px 12px;   /* matches the card bottom */
+}
+.footer-icon {
+  /* background: #ffffff; */
+  padding: 6px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* About section inside card */
+.about-h1 {
+  font-size: 1rem;
+  margin-top: 25px;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.about-p {
+  font-size: 0.65rem;
+  color: #d1d1d1;
+  line-height: 1.45;
+  text-align: left;
+  margin-bottom: 20px;
+}
